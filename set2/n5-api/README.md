@@ -34,4 +34,4 @@ The server listens on port **8001**. The data is stored in an array, so changes 
 }
 ```
 
-For POST and PUT requests, select **Body → JSON** in Thunder Client. All responses are JSON and use status codes such as 200, 201, 400, 404, and 405.
+For POST and PUT requests, select **Body → JSON** in POSTMAN. All responses are JSON and use status codes such as 200, 201, 400, 404, and 405.
